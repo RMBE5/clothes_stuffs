@@ -42,9 +42,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env*.local
-
 # project documentation — tracked on purpose
 # (stack.md, walkthrough.md, implementation_plan.md, task.md,
 #  social-login-setup.md, technical_log.md)
-
 .playwright-mcp
